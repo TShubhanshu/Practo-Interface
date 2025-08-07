@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sheelavathi Natraj",
+    "specialization": "Dermatologist",
+    "experience": 21,
+    "location": "JP Nagar, Bangalore",
+    "clinic": "Sapphire Skin And Aesthetics Clinic",
+    "fee": 800,
+    "availability": "Available Today",
+    "rating": 94,
+    "stories": 1506
+  },
+  {
+    "id": 2,
+    "name": "Aesthetic Heart Dermatology & Cardiology Clinic",
+    "specialization": "Dermatologist",
+    "experience": 12,
+    "location": "Jayanagar, Bangalore",
+    "clinic": "Aesthetic Heart",
+    "fee": 800,
+    "availability": "Available Today",
+    "rating": 97,
+    "stories": 159
+  }
+]
